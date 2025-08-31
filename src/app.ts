@@ -17,7 +17,7 @@ app.use(
   cors({
     origin: [
       "http://localhost:5173",
-      "https://adesanya-mofeoluwa-folajimi.app",
+      "https://adesanya-mofeoluwa-folajimi.vercel.app",
     ],
     credentials: true,
   })
