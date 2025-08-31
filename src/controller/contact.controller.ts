@@ -9,13 +9,11 @@ export const contact_form = async (
 ) => {
   const { name, email, message } = req.body;
 
-  console.log(name, email, message)
-
   try {
     // const send_message = await send_mail(name, email, message);
       await transporter.sendMail({
-    from: process.env.Email,
-    to: process.env.Email,
+    from: process.env.Email || 'sharkollymofeoluwa@gmail.com',
+    to: process.env.Email || 'sharkollymofeoluwa@gmail.com',
     subject: `Contact Form Portfolio <${name} >`,
     text: `${message} ${email}`,
   });
